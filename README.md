@@ -233,6 +233,16 @@ To move window buttons to the left (Mac-style):
 
 ---
 
+## Copyright & Trademark Disclaimer
+
+Nostalgintosh Classic is an independent fan project. It is not affiliated with, endorsed by, or sponsored by Apple Inc., the Fedora Project, Red Hat, or KDE e.V.
+
+- **Trademarks:** Apple, Macintosh, Mac OS, and System 7 are trademarks of Apple Inc. Fedora is a trademark of Red Hat, Inc. KDE and Plasma are trademarks of KDE e.V. All other trademarks belong to their respective owners. They are used here only to describe the hardware, software, and look the project recreates.
+- **Copyrighted artwork:** The System 7 desktop pattern in `System7-pack/Wallpapers/` is Apple's artwork, and Apple's original Chicago and Geneva fonts are not included (the bundled fonts are independent recreations). Third-party material in this repository belongs to its respective copyright holders, is included for nostalgic, non-commercial purposes, is **not** covered by this project's licenses, and should not be reused without the owners' permission. See [BRIEF.md](./BRIEF.md) section 6 for the full list.
+- **Removal requests:** If you own any of this material and want it removed, please [open an issue](../../issues) and it will be taken down.
+
+---
+
 ## License
 
 This project is multi-licensed under **[MIT / Apache-2.0 / GPL-3.0]** (choose the track that fits your use case).
