@@ -248,6 +248,16 @@ Nostalgintosh Classic is an independent fan project. It is not affiliated with, 
 
 ## License
 
+<p>
+  <a href="./BRIEF.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./licenses/brief-logo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./licenses/brief-logo.svg">
+      <img alt="BRIEF — Baseline Rights, Intent, and Explanation File" src="./licenses/brief-logo.svg" width="260">
+    </picture>
+  </a>
+</p>
+
 > **SOURCE CODE DISCLOSURE NOTICE:**
 > - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
