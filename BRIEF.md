@@ -11,12 +11,15 @@
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 # BRIEF — Baseline Rights, Intent, & Explanation File
-**Spec Version:** BRIEF-1.0  
 **Project:** Nostalgintosh Classic Computer  
+**Source Revision:** [`e37ca26bf8dd`](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/tree/e37ca26bf8dd8c778bc8f01bb0c4d699eea31883)  
+**Version (System 7 Aurorae window decoration):** [`1.0`](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/blob/e37ca26bf8dd8c778bc8f01bb0c4d699eea31883/System7-pack/Desktop/aurorae/System7/metadata.desktop#L6)  
+**Version (System 7 Plasma desktop theme):** [`1.0`](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/blob/e37ca26bf8dd8c778bc8f01bb0c4d699eea31883/System7-pack/Desktop/plasma-desktoptheme/System7/metadata.desktop#L6)  
 **Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
-**Governing Legal Text:** See `/licenses/` directory
+**Governing Legal Text:** [Repository notice](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/blob/e37ca26bf8dd8c778bc8f01bb0c4d699eea31883/LICENSE) | [MIT](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/blob/e37ca26bf8dd8c778bc8f01bb0c4d699eea31883/licenses/MIT.txt) | [Apache-2.0](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/blob/e37ca26bf8dd8c778bc8f01bb0c4d699eea31883/licenses/APACHE-2.0.txt) | [GPL-3.0-only](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/blob/e37ca26bf8dd8c778bc8f01bb0c4d699eea31883/licenses/GPL-3.0.txt)  
+**Third-Party Notices:** [Font credits](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/blob/e37ca26bf8dd8c778bc8f01bb0c4d699eea31883/System7-pack/Font/fonts/CREDITS.txt) | [ChicagoFLF notice](https://github.com/Nostalgintosh/Nostalgintosh-Classic-computer/blob/e37ca26bf8dd8c778bc8f01bb0c4d699eea31883/System7-pack/Font/fonts/ChicagoFLF-LICENSE.txt)
 
 ---
 
